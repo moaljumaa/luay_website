@@ -8,26 +8,27 @@ const CookieBanner = () => {
   if (!showCookieBanner) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-lg z-50 p-4">
-      <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+    <div className="fixed bottom-0 left-0 right-0 bg-section-primary border-t border-light shadow-lg z-50 p-4">
+      <div className="container-main flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex-1">
-          <p className="text-sm text-gray-700">
-            Diese Website verwendet Cookies für eine bessere Nutzererfahrung. 
-            <strong className="text-gray-900"> Hosting in Deutschland</strong> • 
-            <strong className="text-gray-900"> DSGVO-konform</strong> • 
-            <strong className="text-gray-900"> SSL-verschlüsselt</strong>
+          <p className="text-body-sm">
+            Diese Website verwendet nur technisch notwendige Cookies. 
+            <strong className="text-primary"> Gehostet in Deutschland</strong> • 
+            <strong className="text-primary"> DSGVO-konform</strong> • 
+            <strong className="text-primary"> Kein Tracking</strong> • 
+            <strong className="text-primary"> Keine Werbecookies</strong>
           </p>
         </div>
         <div className="flex gap-3">
           <button 
             onClick={() => setShowCookieBanner(false)}
-            className="px-4 py-2 bg-blue-600 text-white text-sm rounded hover:bg-blue-700 transition-colors"
+            className="btn-primary text-sm"
           >
-            Akzeptieren
+            Verstanden
           </button>
           <button 
             onClick={() => setShowCookieBanner(false)}
-            className="p-2 text-gray-500 hover:text-gray-700"
+            className="p-2 text-muted hover:text-primary transition-colors"
           >
             <FiX className="w-4 h-4" />
           </button>
